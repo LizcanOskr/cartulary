@@ -70,7 +70,7 @@ class CategoryRow(QWidget):
 class SettingsDialog(QDialog):
     def __init__(self, cfg: dict, parent=None):
         super().__init__(parent)
-        self.setWindowTitle("Configuración - Ordena")
+        self.setWindowTitle("Configuración - Cartulary")
         self.resize(760, 560)
         self.cfg = cfg
         root = QVBoxLayout(self)
@@ -180,7 +180,7 @@ class MainWindow(QMainWindow):
 
         header = QHBoxLayout()
         title_col = QVBoxLayout()
-        title = QLabel("Ordena")
+        title = QLabel("Cartulary")
         title.setStyleSheet("font-size:24px;font-weight:800;color:#182033;")
         subtitle = QLabel("Organiza Escritorio y Descargas. Solo lectura hasta que tú pulses «Organizar».")
         subtitle.setStyleSheet("color:#5e6b85;")
@@ -387,7 +387,7 @@ class MainWindow(QMainWindow):
 def main():
     app = QApplication(sys.argv)
     app.setApplicationName(__appname__)
-    app.setOrganizationName("ordena")
+    app.setOrganizationName("cartulary")
     app.setStyleSheet(APP_STYLE)
     w = MainWindow()
     w.show()

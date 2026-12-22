@@ -1,8 +1,8 @@
-# Ordena
+# Cartulary
 
-**Ordena** es un organizador simple de archivos para Linux (beta). Te ayuda a mantener limpias las carpetas **Escritorio** y **Descargas** moviendo archivos antiguos a las carpetas de destino que tú elijas (por ejemplo, tu **Google Drive** montado como disco).
+**Cartulary** es un organizador simple de archivos para Linux (beta). Te ayuda a mantener limpias las carpetas **Escritorio** y **Descargas** moviendo archivos antiguos a las carpetas de destino que tú elijas (por ejemplo, tu **Google Drive** montado como disco).
 
-![Captura de Ordena](screenshots/ordena-main.png)
+![Captura de Cartulary](screenshots/cartulary-main.png)
 
 ## Qué hace
 
@@ -25,7 +25,7 @@
 
 ## Uso
 
-1. Abre **Ordena**.
+1. Abre **Cartulary**.
 2. Entra en **Configuración** y elige:
    - Las carpetas de origen (Escritorio/Descargas).
    - La antigüedad mínima en días.
@@ -39,7 +39,7 @@
 Descarga el paquete RPM desde la carpeta [`dist/`](dist/) o desde las releases del repositorio e instálalo:
 
 ```bash
-sudo dnf install ./ordena-0.1.0-1.noarch.rpm
+sudo dnf install ./cartulary-0.1.0-1.noarch.rpm
 ```
 
 Dependencias: `python3`, `python3-pyside6`.
@@ -47,7 +47,7 @@ Dependencias: `python3`, `python3-pyside6`.
 También puedes ejecutarlo directamente desde el código fuente:
 
 ```bash
-PYTHONPATH=src python3 -m ordena
+PYTHONPATH=src python3 -m cartulary
 ```
 
 ## Estado

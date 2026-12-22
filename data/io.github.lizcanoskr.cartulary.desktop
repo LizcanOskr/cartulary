@@ -1,10 +1,10 @@
 [Desktop Entry]
 Type=Application
-Name=Ordena
+Name=Cartulary
 GenericName=Organizador de archivos
 Comment=Organiza Escritorio y Descargas moviendo archivos antiguos a tus carpetas (p. ej. Google Drive)
-Exec=ordena
-Icon=io.github.lizcanoskr.ordena
+Exec=cartulary
+Icon=io.github.lizcanoskr.cartulary
 Terminal=false
 Categories=Utility;FileTools;Qt;
 Keywords=files;organizer;desktop;downloads;drive;archivos;organizador;
